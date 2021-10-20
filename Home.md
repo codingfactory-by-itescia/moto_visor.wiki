@@ -2,8 +2,8 @@ ITS DOC TIME !!
 
 ANDROID
 Get Speed on android app:
- - https://developer.android.com/reference/kotlin/androidx/car/app/hardware/info/Speed
- - https://developer.android.com/reference/android/location/Location
+ - KOTLIN - https://developer.android.com/reference/kotlin/androidx/car/app/hardware/info/Speed
+ - JAVA - https://developer.android.com/reference/android/location/Location
 
 
 ARDUINO
