@@ -10,7 +10,8 @@ Get speed with flutter :
  - FLUTTER - https://pub.dev/packages/location
 
 ARDUINO
- - LCD lib: https://github.com/arduino-libraries/LiquidCrystal
+ - LCD lib (UNO): https://github.com/arduino-libraries/LiquidCrystal
+ - OLED lib NANO 33 IOT (faible en mémoire): https://github.com/greiman/SSD1306Ascii
  - Connection Handler: https://github.com/arduino-libraries/Arduino_ConnectionHandler
- - BlueTooth reference: https://www.arduino.cc/en/Reference/ArduinoBLE
+ - BlueTooth: https://www.arduino.cc/en/Reference/ArduinoBLE
 
